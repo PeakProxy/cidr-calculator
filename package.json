@@ -1,0 +1,17 @@
+{
+  "name": "@peakproxy/cidr-calculator",
+  "version": "1.0.0",
+  "description": "Offline IPv4 and IPv6 subnet arithmetic, range conversion and IP allowlist checks.",
+  "license": "MIT",
+  "repository": "github:PeakProxy/cidr-calculator",
+  "homepage": "https://peakproxy.io/tools/cidr-subnet-calculator",
+  "type": "module",
+  "exports": "./index.mjs",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node cli.mjs",
+    "test": "node --test"
+  }
+}
